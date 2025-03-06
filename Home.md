@@ -1,6 +1,7 @@
 # Project-1-Part-3
 
-CS 651 Project 1 Part 3 Group 3
+CS 651 Project 1 Part 3 Group 3<br />
+http://project1part3group3.s3-website-us-east-1.amazonaws.com/
 
 YouTube Video Link: https://youtu.be/hFe8GGX3eSw<br />
 Special Issues Part 1 and 2:
