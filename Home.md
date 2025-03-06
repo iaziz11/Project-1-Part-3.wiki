@@ -11,5 +11,3 @@ Special Issues Part 1 and 2:
 
 ## Website image
 ![website_image](https://github.com/user-attachments/assets/2423a416-a306-4b10-9034-e372ba91cfc9)
-http://project1part3group3.s3-website-us-east-1.amazonaws.com/index.html
-
